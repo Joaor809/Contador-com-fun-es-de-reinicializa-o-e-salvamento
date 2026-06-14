@@ -1,1 +1,1 @@
-"# Contador-com-fun-es-de-reinicializa-o-e-salvamento" 
+Esse é meu primeiro projeto usando JavaScript. Fiz um contador para poder relembrar conceitos básicos de JavaScript.
