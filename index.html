@@ -1,22 +1,151 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Contador</title>
 </head>
 <style>
-    
+    body {
+        margin: 0;
+        min-height: 100vh;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        background: #0f172a;
+    }
+
+    .counter-container {
+        width: 60vh;
+        height: auto;
+
+        background: #1e293b;
+
+        border-radius: 20px;
+
+        padding: 20px;
+
+        box-sizing: border-box;
+    }
+
+    .panel {
+        display: flex;
+        justify-content: center;
+
+        margin-top: 20px;
+    }
+
+    .panel-container {
+        width: 80%;
+        height: 100px;
+
+        background: #0f172a;
+
+        border: 2px solid #334155;
+
+        border-radius: 15px;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #count {
+        color: white;
+        font-size: 3rem;
+        font-weight: bold;
+        margin: 0;
+    }
+
+    .actions {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+
+        margin-top: 60px;
+    }
+
+    .actions button {
+        width: 80px;
+        height: 80px;
+
+        border-radius: 50%;
+        border: none;
+
+        color: white;
+
+        font-size: 2rem;
+
+        cursor: pointer;
+
+        transition: transform .2s;
+    }
+
+    .actions button:hover {
+        transform: scale(1.05);
+    }
+
+    #btn-add {
+        background: #22c55e;
+    }
+
+    #btn-reduce {
+        background: #ef4444;
+    }
+
+    .options {
+        display: flex;
+        justify-content: center;
+
+        gap: 10px;
+
+        margin-top: 60px;
+    }
+
+    .options button {
+        padding: 12px 18px;
+
+        border: none;
+        border-radius: 10px;
+
+        background: #334155;
+        color: white;
+
+        cursor: pointer;
+
+        transition: .2s;
+    }
+
+    .options button:hover {
+        background: #475569;
+    }
 </style>
+
 <body>
-    <p id="count">0</p>
-    <section class="buttons">
-        <button onclick="adicionarContador()">+</button>
-        <button onclick="diminuirContador()">-</button>
-        <button onclick="resetarContador()">Resetar</button>
-        <button onclick="salvarContador()">Salvar</button>
-        <button onclick="carregarContador()">Carregar</button>
-    </section>
+    <div class="counter">
+        <div class="counter-container">
+            <div class="panel">
+                <div class="panel-container">
+                    <p id="count">0</p>
+                </div>
+            </div>
+            <section class="buttons">
+                <div class="actions">
+                    <button id="btn-add" onclick="adicionarContador()">+</button>
+                    <button id="btn-reduce" onclick="diminuirContador()">-</button>
+                </div>
+                <div class="options">
+                    <button onclick="resetarContador()">Resetar</button>
+                    <button onclick="salvarContador()">Salvar</button>
+                    <button onclick="carregarContador()">Carregar</button>
+                </div>
+            </section>
+        </div>
+    </div>
 </body>
 <script src="script.js"></script>
+
 </html>
